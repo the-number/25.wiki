@@ -1,0 +1,6 @@
+Welcome to the 25 wiki!
+About language
+
+lalr-scm, and such like.
+
+Just examples to help digest the details
