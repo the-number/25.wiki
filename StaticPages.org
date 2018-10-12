@@ -1,6 +1,6 @@
 The static page, and their deployment, and some semi-automation.
 
-#_BEGIN_SRC txt
+#+BEGIN_SRC txt
 language: c
 sudo: false
 install: true
